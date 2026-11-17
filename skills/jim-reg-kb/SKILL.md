@@ -5,7 +5,7 @@ compliance_review: "待核验：上架三铁律 ①国家/国际合规 ②AI特�
 name: jim-reg-kb
 display_name: "jim-法规-知识库"
 displayName: jim-法规-知识库
-description: "医疗器械注册工程师的「随身资料库」——中国 NMPA / 美国 FDA / 欧盟 MDR / 日本 PMDA 及东南亚·拉美全球注册路径与分类，UDI、STED 技术文件、生物相容性(ISO 10993)、GMP 质量体系、上市后监管、标签与 IFU、供应商合规要点与官方直达链接。何时用：jim-法规-知识库。"
+description: "医疗器械注册工程师的「随身资料库」——中国 NMPA / 美国 FDA / 欧盟 MDR / 日本 PMDA 及东南亚·拉美全球注册路径与分类，UDI、STED 技术文件、生物相容性(ISO 10993)、微生物学试验方法(GB/T 14233.3-2024)、GMP 质量体系、上市后监管、标签与 IFU、供应商合规要点与官方直达链接。何时用：jim-法规-知识库。"
 description_zh: 医疗器械注册工程师的「随身资料库」——中/美/欧/日及全球注册路径与分类、UDI/STED/生物相容性/GMP/上市后/标签IFU/供应商合规 8 大枢纽要点与官方直达链接一站直达。
 description_en: All-in-one hub for medical device registration engineers — global pathways & classification (CN NMPA / US FDA / EU MDR / JP PMDA / ASEAN·LATAM), plus 8 topic hubs (UDI, STED, biocompatibility ISO 10993, GMP, post-market, labeling & IFU, supplier compliance, cycle-cost) with verified official links. From feasibility to certificate, no more scattered searching.
 version: 1.1.0
@@ -65,6 +65,7 @@ verified_links: "2026-08-14 浏览器级复核：119条官方链接抽样14条�
 - "UDI" / "唯一标识" / "发码机构"
 - "STED" / "技术文件" / "注册资料" / "eSTAR" / "eRPS"
 - "生物相容性" / "ISO 10993" / "GB/T 16886"
+- "GB/T 14233.3-2024" / "14233.3" / "无菌检查" / "细菌内毒素检查" / "生物负载测定" / "无菌试验"
 - "GMP" / "ISO 13485" / "QSR" / "QMSR" / "工艺验证" / "再处理验证"
 - "上市后" / "不良事件" / "召回" / "PMS" / "FSCA"
 - "标签" / "IFU" / "说明书"
@@ -95,6 +96,7 @@ verified_links: "2026-08-14 浏览器级复核：119条官方链接抽样14条�
 | 风险管理/ISO 14971 | `风险管理枢纽.md` |
 | 临床评价/同品种/CER | `临床评价枢纽.md` |
 | 灭菌/无菌包装/SAL | `灭菌包装验证枢纽.md` |
+| GB/T 14233.3—2024/无菌检查/细菌内毒素/生物负载/无菌试验 | [GB_T_14233.3-2024_微生物学试验方法.md](references/GB_T_14233.3-2024_微生物学试验方法.md) |
 | 注册检验/申报/eRPS/eSTAR | `注册检验与申报实操枢纽.md` |
 | 变更/延续/807.81 | `变更延续管理枢纽.md` |
 | 软件/SaMD/网络安全/人因 | `软件人因枢纽.md` |
