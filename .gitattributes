@@ -1,0 +1,4 @@
+# Keep byte-hashed GMP content stable across Windows and Unix checkouts.
+skills/jim-13485-gmp/LICENSE.md text eol=lf
+skills/jim-13485-gmp/SKILL.md text eol=lf
+skills/jim-13485-gmp/references/*.md text eol=lf

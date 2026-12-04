@@ -5,9 +5,9 @@ compliance_review: "待核验：上架三铁律 ①国家/国际合规 ②AI特�
 name: jim-reg-kb
 display_name: "jim-法规-知识库"
 displayName: jim-法规-知识库
-description: "医疗器械注册工程师的「随身资料库」——中国 NMPA / 美国 FDA / 欧盟 MDR / 日本 PMDA 及东南亚·拉美全球注册路径与分类，UDI、STED 技术文件、生物相容性(ISO 10993)、微生物学试验方法(GB/T 14233.3-2024)、GMP 质量体系、上市后监管、标签与 IFU、供应商合规要点与官方直达链接。何时用：jim-法规-知识库。"
-description_zh: 医疗器械注册工程师的「随身资料库」——中/美/欧/日及全球注册路径与分类、UDI/STED/生物相容性/GMP/上市后/标签IFU/供应商合规 8 大枢纽要点与官方直达链接一站直达。
-description_en: All-in-one hub for medical device registration engineers — global pathways & classification (CN NMPA / US FDA / EU MDR / JP PMDA / ASEAN·LATAM), plus 8 topic hubs (UDI, STED, biocompatibility ISO 10993, GMP, post-market, labeling & IFU, supplier compliance, cycle-cost) with verified official links. From feasibility to certificate, no more scattered searching.
+description: "医疗器械注册工程师的「随身资料库」——中国 NMPA / 美国 FDA / 欧盟 MDR / 日本 PMDA 及东南亚·拉美全球注册路径与分类，UDI、STED 技术文件、生物相容性(ISO 10993)、微生物学试验方法(GB/T 14233.3-2024)、GMP 质量体系、无菌生产检查与注册体系核查、上市后监管、标签与 IFU、供应商合规要点与官方直达链接。何时用：jim-法规-知识库。"
+description_zh: 医疗器械注册工程师的「随身资料库」——中/美/欧/日及全球注册路径与分类、UDI/STED/生物相容性/GMP/无菌生产检查与注册体系核查/上市后/标签IFU/供应商合规专题与官方入口。
+description_en: Reference hubs for medical device registration engineers — global pathways and classification, UDI, STED, biocompatibility, GMP, sterile-device inspections, registration QMS verification, post-market, labeling and supplier compliance, with official source links.
 version: 1.1.0
 author: 注册老炮@MedXpert
 category: 文档处理
@@ -23,7 +23,7 @@ verified_links: "2026-08-14 浏览器级复核：119条官方链接抽样14条�
 
 医疗器械注册工程师的**结构化资料枢纽**。把分散在 NMPA / FDA / EU MDR / PMDA 及各市场官网的法规、标准、申报系统、模板，按「市场 × 注册阶段 × 产品类别」整理成可点击直达的官方源。覆盖从**产品立项 → 分类与路径 → 技术文件 → 质量体系 → 注册申报 → 审评获批 → 上市后**的全流程。
 
-内置 8 大专题枢纽 + 1 份全球注册索引 + 1 份多市场分类实证：
+内置专题枢纽、全球注册索引与多市场分类实证（新增检查／核查文件的核验日期见各专题）：
 
 | 模块 | 内容 |
 |---|---|
@@ -53,7 +53,7 @@ verified_links: "2026-08-14 浏览器级复核：119条官方链接抽样14条�
 - **不是泛泛而谈，是「真实注册证验证过」的结论**：关节镜钳/篮钳等的分类不做拍脑袋推断，而以各市场主流产品的实际注册证为依据；边界情形明确标注"待核验 / 走分类界定"，不误导。
 - **官方源一站直达**：每个要点都附带 NMPA / FDA / EU MDR / PMDA / 各国官网的直达链接，结论可溯源、可复核，不用再自己全网捞。
 - **覆盖中 / 美 / 欧 / 日 + 东南亚·拉美**：从单一市场到 13 国横向对比都有，出海报证、立项是哪条路一眼看清。
-- **链接已逐条核验**：references 内 119 条官方链接于 2026-08-14 经浏览器级复核，死链率趋近于零（仅欧盟 EUDAMED 旧入口偶发维护、器审中心为 JS 渲染站，均非死链）。
+- **来源可核验**：历史抽查记录见文末；新增资料的核验日期、方式及未完成项见对应专题。历史样本可达不代表全库链接均已逐条验证，也不保证使用日仍可达。
 - **作者即从业者**：由医疗器械国际业务一线（熟悉 GMP / NMPA 法规、海外报证）整理维护，贴近真实申报场景。
 
 ## 触发场景（Triggers）
@@ -67,6 +67,7 @@ verified_links: "2026-08-14 浏览器级复核：119条官方链接抽样14条�
 - "生物相容性" / "ISO 10993" / "GB/T 16886"
 - "GB/T 14233.3-2024" / "14233.3" / "无菌检查" / "细菌内毒素检查" / "生物负载测定" / "无菌试验"
 - "GMP" / "ISO 13485" / "QSR" / "QMSR" / "工艺验证" / "再处理验证"
+- "无菌医疗器械检查指导原则" / "注册质量管理体系核查指南" / "注册前专项内审"
 - "上市后" / "不良事件" / "召回" / "PMS" / "FSCA"
 - "标签" / "IFU" / "说明书"
 - "供应商合规" / "13485 证书" / "材质证明"
@@ -93,6 +94,8 @@ verified_links: "2026-08-14 浏览器级复核：119条官方链接抽样14条�
 | 周期/费用/有效期对比 | `注册周期费用有效期对比枢纽.md` |
 | 供应商/材质合规 | `原材料供应商合规枢纽.md` |
 | GMP/质量体系/验证 | `GMP质量体系与验证枢纽.md` |
+| 无菌医疗器械生产检查／无菌专项 | [无菌医疗器械检查指导原则](references/医疗器械生产质量管理规范无菌医疗器械检查指导原则.md) |
+| 注册质量管理体系核查／注册前专项内审依据 | [注册质量管理体系核查指南](references/医疗器械注册质量管理体系核查指南.md)；生成内审表转到 `jim-13485-gmp` 的[专项工作流](../jim-13485-gmp/references/注册申报前专项内审工作流.md) |
 | 风险管理/ISO 14971 | `风险管理枢纽.md` |
 | 临床评价/同品种/CER | `临床评价枢纽.md` |
 | 灭菌/无菌包装/SAL | `灭菌包装验证枢纽.md` |
@@ -141,17 +144,19 @@ verified_links: "2026-08-14 浏览器级复核：119条官方链接抽样14条�
 - **欧盟 MDR**：可重复使用外科器械按 Rule 6 多归 **Class I（自我声明 + CE）**；无菌/测量/带软件等才需公告机构介入。Arthrex / Smith&Nephew / Stryker 持 CE。
 - **日本 PMDA**：结构（一般Ⅰ/管理Ⅱ/高度管理Ⅲ·Ⅳ）正确，但"多数复用手动关节镜钳为 I 类"系推断，须按具体 **JMDN 编码**（如 361030 関節鏡用把持鉗子）在 PMDA 查实，标注 ⚠️ 待核验。
 - **东南亚/拉美**：区间正确（泰国 Thai FDA 明确"可重复使用手术器械"= Class 1 = ASEAN A 类）；具体国家略有差异，以各国官网为准。
-- **官方链接有效性**：FDA/ISO 站点 bot 探测常返 404/403（反爬），但浏览器可正常打开；判定链接是否有效必须以 WebFetch（浏览器级）为准，不能只看 urllib 探测码。
+- **官方链接有效性**：区分正文成功获取、附件成功下载、访问受限和人工浏览器核验。WebFetch是网页抓取，不等于真实浏览器核验；工具失败不能单独证明链接失效，也不能据此断言浏览器可正常打开。
 
 ## 注意事项
 
 - 本技能资料为公开官方信息整理，**不构成法规意见**；实际申报请以监管机构最新发布与专业法规事务（RA）判断为准。
 - 各国分类以"主流产品注册证验证"为依据，边界产品仍建议走**分类界定申请**。
-- 发布/分享给他人的版本，请确保 references 中的官方链接经 WebFetch 复核可达。
+- 发布/分享前复核使用到的官方来源，如实记录所用方式和结果；访问受限时标待核验，不能声称已读取原文或完成浏览器核验。
 
-## 链接核验记录（2026-08-14）
+## 上游历史链接核验记录（2026-08-14）
 
-浏览器级（WebFetch）抽查 119 条官方链接中的 14 条代表性样本：
+以下为上游保留的历史记录，非本次验收结论；原记录将WebFetch称为浏览器级，本包不采纳此等同关系。新增2026年检查／核查资料的获取结果见各专题，不能用此记录替代核验。
+
+上游记录称以WebFetch抽查119条官方链接中的14条代表性样本：
 
 - **正常（13/14）**：NMPA、FDA、ISO、health.ec.europa.eu、PMDA、eCFR、UDI 数据库(udi.nmpa.gov.cn)、SAMR、泰国 FDA 等均正常打开。
 - **⚠️ webgate.ec.europa.eu（EUDAMED 旧入口）**：抽样时欧盟官网显示"服务器临时不可用"，属官方临时维护，非死链。建议优先使用稳定入口：`https://health.ec.europa.eu/medical-devices-eudamed_en`。
@@ -161,7 +166,7 @@ verified_links: "2026-08-14 浏览器级复核：119条官方链接抽样14条�
 ## FAQ（常见问题）
 
 - **Q：链接打不开 / 提示 404 或 403，是不是失效了？**
-  不一定。FDA / ISO 等官网会拦截程序探测（反爬），对脚本返回 404/403，但浏览器正常打开。请以浏览器访问为准；判定失效必须用浏览器级（WebFetch）核验。
+  不一定。程序抓取可能受反爬、网络或工具限制；记录实际结果，可换官方转载或请用户人工核验。没有观察到浏览器成功访问，就不声称浏览器正常打开；WebFetch不是浏览器自动化。
 - **Q：链接确实失效了怎么办？**
   ① 换稳定入口：如 EUDAMED 旧入口 `webgate.ec.europa.eu` 偶发维护，改用 `health.ec.europa.eu/medical-devices-eudamed`；② 在监管官网站内搜关键词（NMPA / FDA 站内搜索）；③ 在本技能对话中说明，会用 WebFetch 重新核验并更新核验记录。
 - **Q：某产品到底归几类？**

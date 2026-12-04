@@ -2,7 +2,7 @@
 
 Package five medical-device skills as a **DeepSeek Harness (dsh)** profile bundle:
 
-- `jim-13485-gmp` — GMP / ISO 13485 quality-system documents
+- `jim-13485-gmp` — GMP / ISO 13485 documents and pre-registration product audit checklists; company procedures are supplied per conversation
 - `jim-sted-mdr-50k` — international technical documentation (STED, MDR, 510(k)); display name `jim-STED-MDR-50K`
 - `jim-reg-kb` — regulatory knowledge base; display name `jim-法规-知识库`
 - `jim-bartender-ifu` — labeling and IFU
@@ -47,8 +47,9 @@ package name to `dsh.profile.bundles`, run `pnpm install`, restart dsh.
 ## Verify
 
 ```bash
-node test/smoke.mjs
-# ok: 5 skills, provider=medxpert-skills
+npm test
+# Runs the provider smoke test plus audit routing, source-table and integrity checks.
+# These are host-free checks, not an end-to-end LLM behavior guarantee.
 ```
 
 In the host: ask a GMP / ISO 13485 question, or name the skill explicitly
