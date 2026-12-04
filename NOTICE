@@ -65,6 +65,15 @@ Changes made by this package
   Directory names, `name:` values, and trigger text were changed.
 - The original full collection remains in the local backup taken before this
   change.
+- Added public regulatory references and DOCX-to-Markdown transcriptions for the
+  2026 sterile-device inspection principles and the 2022 registration QMS
+  verification guide, with official sources, acquisition dates and source hashes.
+- Extended jim-13485-gmp with a pre-registration product audit workflow using
+  company procedures supplied per conversation, without writing them to the KB.
+  Added workflow documentation and host-free regression checks.
+- Added a generic controlled-document inventory intake branch: directory,
+  document-body and execution-record evidence stay separate; company inventory
+  entries and mappings are not bundled.
 - No upstream binary asset (logo, icon, image) is redistributed.
 
 Trademarks
